@@ -16,7 +16,7 @@ int main()
 
     cout << "1. Display Array" <<endl;
     cout << "2. Insert Element"<< endl;
-    cout << "\n3. Delete Element";
+    cout << "3. Delete Element"<<endl;
     cout << "\nEnter your choice: ";
     cin >> choice;
 
