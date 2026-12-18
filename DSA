@@ -14,8 +14,8 @@ int main()
         cin >> arr[i];
     }
 
-    cout << "\n1. Display Array";
-    cout << "\n2. Insert Element";
+    cout << "1. Display Array" <<endl;
+    cout << "2. Insert Element"<< endl;
     cout << "\n3. Delete Element";
     cout << "\nEnter your choice: ";
     cin >> choice;
