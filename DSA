@@ -1,64 +1,35 @@
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    int arr[100], n, choice, pos, value;
+int main() {
+    int arr[100], n, position;
 
-    cout << "Enter size of array: ";
+    cout << "Enter number of elements: ";
     cin >> n;
 
-    cout << "Enter array elements: ";
-    for (int i = 0; i < n; i++)
-    {
+    cout << "Enter array elements:\n";
+    for (int i = 0; i < n; i++) {
         cin >> arr[i];
     }
 
-    cout << "1. Display Array" <<endl;
-    cout << "2. Insert Element"<< endl;
-    cout << "3. Delete Element"<<endl;
-    cout << "\nEnter your choice: ";
-    cin >> choice;
+    cout << "Enter position to delete (1 to " << n << "): ";
+    cin >> position;
 
-    switch (choice)
-    {
-        case 1:
-            for (int i = 0; i < n; i++)
-                cout << arr[i] << " ";
-            break;
+    if (position < 1 || position > n) {
+        cout << "Invalid position.";
+    } else {
+        // Shift elements to the left
+        for (int i = position - 1; i < n - 1; i++) {
+            arr[i] = arr[i + 1];
+        }
 
-        case 2:
-            cout << "Enter position and value: ";
-            cin >> pos >> value;
+        n--;
 
-            for (int i = n; i >= pos; i--)
-                arr[i] = arr[i - 1];
-
-            arr[pos - 1] = value;
-            n++;
-
-            cout << "Element inserted!";
-            break;
-
-        case 3:
-            cout << "Enter position to delete: ";
-            cin >> pos;
-
-            for (int i = pos - 1; i < n - 1; i++)
-                arr[i] = arr[i + 1];
-
-            n--;
-
-            cout << "Element deleted!";
-            break;
-
-        default:
-            cout << "Invalid choice!";
+        cout << "Array after deletion:\n";
+        for (int i = 0; i < n; i++) {
+            cout << arr[i] << " ";
+        }
     }
-
-    cout << "\nUpdated Array: ";
-    for (int i = 0; i < n; i++)
-        cout << arr[i] << " ";
 
     return 0;
 }
