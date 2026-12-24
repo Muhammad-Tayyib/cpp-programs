@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    int arr[100], n, position;
+    int arr[80], n, position;
 
     cout << "Enter number of elements: ";
     cin >> n;
@@ -27,7 +27,7 @@ int main() {
 
         cout << "Array after deletion:\n";
         for (int i = 0; i < n; i++) {
-            cout << arr[i] << " ";
+            cout << arr[i] << "  ";
         }
     }
 
