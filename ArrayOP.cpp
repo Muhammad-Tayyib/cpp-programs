@@ -2,21 +2,27 @@
 #include <iostream>
 using namespace std;
 
-int main() {
-    int arr[10] = {10, 20, 30, 40, 50};
-    int size = 5;
-    int pos = 3;
-    int value = 50;
+int main()
+{
+    int arr1[5] = {10, 20, 30, 40, 50};
+    int arr2[5];
 
-    for (int i = size; i > pos; i--) {
-        arr[i] = arr[i - 1];
+    // Copy elements
+    for(int i = 0; i < 5; i++)
+    {
+        arr2[i] = arr1[i];
     }
 
-    arr[pos] = value;
-    size++;
+    cout << "Original Array: ";
+    for(int i = 0; i < 5; i++)
+    {
+        cout << arr1[i] << " ";
+    }
 
-    for (int i = 0; i < size; i++) {
-        cout << arr[i] << " ";
+    cout << "\nCopied Array: ";
+    for(int i = 0; i < 5; i++)
+    {
+        cout << arr2[i] << " ";
     }
 
     return 0;

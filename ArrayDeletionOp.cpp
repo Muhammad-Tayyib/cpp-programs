@@ -1,34 +1,28 @@
+
 #include <iostream>
 using namespace std;
 
-int main() {
-    int arr[80], n, position;
+int main()
+{
+    int arr1[5] = {10, 20, 30, 40, 50};
+    int arr2[5];
 
-    cout << "Enter number of elements: ";
-    cin >> n;
-
-    cout << "Enter array elements:\n";
-    for (int i = 0; i < n; i++) {
-        cin >> arr[i];
+    // Copy elements
+    for(int i = 0; i < 5; i++)
+    {
+        arr2[i] = arr1[i];
     }
 
-    cout << "Enter position to delete (1 to " << n << "): ";
-    cin >> position;
+    cout << "Original Array: ";
+    for(int i = 0; i < 5; i++)
+    {
+        cout << arr1[i] << " ";
+    }
 
-    if (position < 1 || position > n) {
-        cout << "Invalid position.";
-    } else {
-        // Shift elements to the left
-        for (int i = position - 1; i < n - 1; i++) {
-            arr[i] = arr[i + 1];
-        }
-
-        n--;
-
-        cout << "Array after deletion:\n";
-        for (int i = 0; i < n; i++) {
-            cout << arr[i] << "  ";
-        }
+    cout << "\nCopied Array: ";
+    for(int i = 0; i < 5; i++)
+    {
+        cout << arr2[i] << " ";
     }
 
     return 0;
