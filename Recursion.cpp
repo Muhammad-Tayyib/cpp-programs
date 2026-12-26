@@ -13,6 +13,6 @@ void printnumbers(int n){ //this is for recursion
 
 int main(){
 
-    printnumbers(n);
+    printnumbers(4);
     return 0;
 }
