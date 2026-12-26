@@ -1,18 +1,20 @@
-#include<iostream>
+
+#include <iostream>
 using namespace std;
 
-void printnumbers(int n){ //this is for recursion
-    if(n==1){
-        cout << "\n1 "; //this is for base case
-        return;
+int factorial(int n)
+{
+    if (n == 0)
+    {
+        return 1;
     }
 
-    cout << n << "  ";
-    printnumbers(n-1);
+    return n * factorial(n - 1);
 }
 
-int main(){
+int main()
+{
+    cout << factorial(5);
 
-    printnumbers(4);
     return 0;
 }
