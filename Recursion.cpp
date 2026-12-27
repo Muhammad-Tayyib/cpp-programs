@@ -1,20 +1,15 @@
-
-#include <iostream>
+#include<iostream>
 using namespace std;
 
-int factorial(int n)
-{
-    if (n == 0)
-    {
+int factorial(int n){
+    if(n==0){
         return 1;
     }
-
-    return n * factorial(n - 1);
+    return n * factorial(n-1);
 }
 
-int main()
-{
-    cout << factorial(5);
+int main(){
 
+    cout << "Factorail is ="<< factorial(8)<< endl;
     return 0;
 }
