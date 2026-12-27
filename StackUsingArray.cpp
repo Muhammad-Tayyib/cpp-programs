@@ -7,9 +7,9 @@ int main()
     int top = -1;
 
     // Push operation
-    stack[++top] = 10;
-    stack[++top] = 20;
-    stack[++top] = 30;
+    stack[++top] = 100;
+    stack[++top] = 200;
+    stack[++top] = 300;
 
     cout << "Stack elements: ";
 
