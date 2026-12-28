@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    int stack[5];
+    int stack[10];
     int top = -1;
 
     // Push operation
