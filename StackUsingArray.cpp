@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
     int stack[10];
-    int top = -1;
+    int top = -2;
 
     // Push operation
     stack[++top] = 100;
