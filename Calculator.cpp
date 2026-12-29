@@ -6,7 +6,7 @@ int main() {
     double num1, num2;
     int choice;
 
-    cout << "===== SIMPLE CALCULATOR =====" << endl;
+    cout << "   SIMPLE CALCULATOR   " << endl;
 
     cout << "Enter first number: ";
     cin >> num1;
@@ -14,7 +14,7 @@ int main() {
     cout << "Enter second number: ";
     cin >> num2;
 
-    cout << "\n1. Addition";
+    cout << "1. Addition"<< endl ;
     cout << "\n2. Subtraction";
     cout << "\n3. Multiplication";
     cout << "\n4. Division";
