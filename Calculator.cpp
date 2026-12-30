@@ -15,9 +15,9 @@ int main() {
     cin >> num2;
 
     cout << "1. Addition"<< endl ;
-    cout << "\n2. Subtraction";
-    cout << "\n3. Multiplication";
-    cout << "\n4. Division";
+    cout << "2. Subtraction"<< endl;
+    cout << "3. Multiplication"<< endl;
+    cout << "4. Division"<< endl;
 
     cout << "\nChoose operation: ";
     cin >> choice;
